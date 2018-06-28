@@ -29,7 +29,7 @@ https://www.reddit.com/r/ObsidianProject/
 Fingers crossed🤞 your application should start syncing with the correct blockchain from good pairs which have the correct block. Please note that during this process you have removed any currently mined/synced blocks and will be starting fresh which could take a while depending on the current block number on the primary chain, your internet connection, and how many peers you are connected to.
 
 ## Syncing problems with Obsidian-QT
-Please view the separate wiki page on [Wallet Syncing](https://github.com/obsidianproject/Obsidian-Qt/wiki/Wallet-Syncing)
+Please view the separate wiki page on [Wallet Syncing](https://github.com/obsidianplatform/Obsidian-Qt/wiki/Wallet-Syncing)
 
 There is a reported issue with Apple routers. Apple routers are not Node friendly for any blockchain. Apple routers do not have UPNP and stop cnonections even with the correct ports forwarded.
 

@@ -1,4 +1,4 @@
-If you are running the Obsidian Blockchain headless (via `obsidiand` binary process) you can use the commands below to enable staking on your machine. If you do not have `obsidiand` installed, please view [this guide](https://github.com/obsidianproject/Obsidian-Qt/wiki/) to learn how to build from source.
+If you are running the Obsidian Blockchain headless (via `obsidiand` binary process) you can use the commands below to enable staking on your machine. If you do not have `obsidiand` installed, you can view the guide for staking on a VPS to understand the build process for the wallet binary file. [Wallet Setup on VPS](https://github.com/obsidianplatform/Obsidian-Qt/wiki/Wallet-Staking-on-VPS#obsidian-qt-installation).
 
 # Enable staking on `obsidiand`
 ### No warranties for any losses!

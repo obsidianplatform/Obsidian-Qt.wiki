@@ -23,7 +23,7 @@ Please refer to the [Obsidian-QT Wallet release](https://github.com/obsidianplat
 If you are planning to run the Obsidian Blockchain as a background process on your machine, such as on a Virtual Private Server *(VPS)* or the Raspberri-Pi you can build the `obsidiand` binary file from the source. While using `obsidiand` you can stake your wallet balance, view transactions, send Obsidian (ODN), and backup your wallet. There is no graphical interface for `obsidiand`.
 
 For more information on building the `obsidiand` binary file, please view these Wiki pages for complete instructions:
-* [`obsidiand` on a VPS running Ubuntu 16.04](https://github.com/obsidianplatform/Obsidian-Qt/wiki)
+* [`obsidiand` on a VPS running Ubuntu 16.04](https://github.com/obsidianplatform/Obsidian-Qt/wiki/Wallet-Staking-on-VPS)
 * [`obsidiand` on a Raspberry Pi](https://github.com/obsidianplatform/Obsidian-Qt/wiki)
 
 # Community Contibutions

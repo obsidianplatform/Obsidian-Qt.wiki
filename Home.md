@@ -24,7 +24,7 @@ If you are planning to run the Obsidian Blockchain as a background process on yo
 
 For more information on building the `obsidiand` binary file, please view these Wiki pages for complete instructions:
 * [`obsidiand` on a VPS running Ubuntu 16.04](https://github.com/obsidianplatform/Obsidian-Qt/wiki/Wallet-Staking-on-VPS)
-* [`obsidiand` on a Raspberry Pi](https://github.com/obsidianplatform/Obsidian-Qt/wiki)
+* [`obsidiand` on a Raspberry Pi](https://github.com/obsidianplatform/Obsidian-Qt/wiki/Wallet-Staking-on-Raspberry-Pi)
 
 # Community Contibutions
 * [Linux wallet text guide by @cooin](https://pastebin.com/zU8pBcqL)

@@ -13,15 +13,15 @@ I am in the process of creating a video guide to go along with the information d
 I've run through this a few times on the bare minimum for a Digital Ocean VPS and it took **~35 minutes** from start to finish. The more CPU/Cores you have to get through the installation the faster it should go.
 
 #### Guide Contents
-1. SSH Basics
-2. VPS Basics
-3. Digital Ocean VPS Setup
-4. Obsidian-QT Installation
-5. Wallet Setup
-6. ODN Address Setup
-7. Staking your ODN
-8. Useful obsidiand commands
-9. Exporting your address/wallet
+1. [SSH Basics](#ssh-guide)
+2. [VPS Basics](#vps-guide)
+3. [Digital Ocean VPS Setup](#vps-digital-ocean-setup)
+4. [Obsidian-QT Installation](#obsidian-qt-installation)
+5. [Wallet Setup](#wallet-setup)
+6. [ODN Address Setup](#first-odn-address-setup)
+7. [Staking your ODN](#staking-your-odn)
+8. [Useful obsidiand commands](#useful-obsidiand-commands)
+9. [Exporting your address/wallet](#exporting-your-addresswallet)
 
 ## Prerequisites 
 1. Familiarity with your computer's Terminal (Mac), Console (Windows), Shell (Linux/Ubuntu).

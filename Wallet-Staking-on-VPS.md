@@ -140,7 +140,7 @@ echo "rpcport=8332" >> $config
 # Download Obsidian-QT Git Repo and go to the src/ directory
 mkdir ~/github
 cd ~/github
-git clone https://github.com/obsidianproject/Obsidian-QT.git obsidian-qt
+git clone https://github.com/obsidianplatform/Obsidian-QT.git obsidian-qt
 cd obsidian-qt/src
 
 # Build the obsidian executable file with all processors available

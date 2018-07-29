@@ -16,6 +16,30 @@ https://www.reddit.com/r/ObsidianProject/
 - Obsidiand binary file *(headless process)*:
   - [Written guide](https://github.com/obsidianplatform/Obsidian-Qt/wiki/Staking-with-Obsidiand)
 
+## Where is the Obsidian wallet on my computer?
+
+#### Mac
+
+```
+~/Library/Application Support/ObsidianQt/wallet.dat
+```
+1. Open the Finder Application.
+2. Press `⌘ Shift G` to open up the "Go" prompt.
+3. Paste `~/Library/Application Support/ObsidianQt/` and press "Go".
+4. You should see the `wallet.dat` file.
+
+#### Windows
+
+```
+%appdata%\ObsidianQt\wallet.dat
+```
+
+#### Ubuntu/Linux
+
+```
+~/.obsidian/wallet.dat
+```
+
 ## I'm synced but on the wrong chain, what can I do?
 1. Close your wallet application (Obsidian-QT or `obsidiand` process).
 2. Create a fresh backup of your `wallet.dat` or save the `private key`.
